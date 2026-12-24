@@ -61,7 +61,7 @@ ax.axvspan(14.5, 18.5, alpha=0.1, color='orange', label='Playoffs')
 
 ax.set_xlabel('Week', fontsize=12, fontweight='bold')
 ax.set_ylabel('Fantasy Points', fontsize=12, fontweight='bold')
-ax.set_title('2025 Championship: Weekly Score Trend\n(Regular Season + Playoffs)',
+ax.set_title('2025-2026 Season: Weekly Score Trend\n(Regular Season + Playoffs)',
              fontsize=14, fontweight='bold', pad=20)
 ax.legend(loc='upper left', fontsize=11)
 ax.grid(True, alpha=0.3)
@@ -107,7 +107,7 @@ bars2 = ax.bar(x + width/2, [s * 24 for s in qb_starts], width, label='Games Sta
 
 ax.set_xlabel('Quarterback', fontsize=12, fontweight='bold')
 ax.set_ylabel('Fantasy Points', fontsize=12, fontweight='bold')
-ax.set_title('2025 QB Performance Comparison\n(Total FPTS vs Games Started)',
+ax.set_title('2025-2026 Season QB Performance Comparison\n(Total FPTS vs Games Started)',
              fontsize=14, fontweight='bold', pad=20)
 ax.set_xticks(x)
 ax.set_xticklabels(qb_names)
@@ -150,7 +150,7 @@ bars = ax.barh(range(len(players)), points, color=bar_colors, alpha=0.8)
 ax.set_yticks(range(len(players)))
 ax.set_yticklabels(players, fontsize=11)
 ax.set_xlabel('Fantasy Points', fontsize=12, fontweight='bold')
-ax.set_title('Top 10 Players - Total Fantasy Points\n(2025 Season)',
+ax.set_title('Top 10 Players - Total Fantasy Points\n(2025-2026 Season)',
              fontsize=14, fontweight='bold', pad=20)
 ax.invert_yaxis()
 ax.grid(True, alpha=0.3, axis='x')
@@ -204,7 +204,7 @@ ax2.grid(True, alpha=0.3, axis='y')
 for i, margin in enumerate(margins):
     ax2.text(i, margin + 2, f'+{margin:.1f}', ha='center', fontsize=11, fontweight='bold')
 
-plt.suptitle('Playoff Performance Analysis - 2025 Championship',
+plt.suptitle('Playoff Performance Analysis - 2025-2026 Season Championship',
              fontsize=14, fontweight='bold', y=1.02)
 plt.tight_layout()
 plt.savefig(viz_dir / '4_playoff_performance.png', dpi=300, bbox_inches='tight')
@@ -235,7 +235,7 @@ ax.fill_between([0, max_score], 0, [0, max_score], alpha=0.1, color='red', label
 
 ax.set_xlabel('Opponent Score', fontsize=12, fontweight='bold')
 ax.set_ylabel('Your Score', fontsize=12, fontweight='bold')
-ax.set_title('Points For vs Points Against Efficiency\n(All Matchups 2025 Season)',
+ax.set_title('Points For vs Points Against Efficiency\n(All Matchups 2025-2026 Season)',
              fontsize=14, fontweight='bold', pad=20)
 ax.legend(fontsize=10, loc='upper left')
 ax.grid(True, alpha=0.3)
@@ -266,7 +266,7 @@ ax.bar(weeks, [1]*len(weeks), color=colors, alpha=0.8, width=0.8, edgecolor='bla
 
 ax.set_xlabel('Week', fontsize=12, fontweight='bold')
 ax.set_ylabel('Result', fontsize=12, fontweight='bold')
-ax.set_title('2025 Season Win/Loss Record\n(14 Regular Season + 4 Playoff Weeks)',
+ax.set_title('2025-2026 Season Win/Loss Record\n(14 Regular Season + 4 Playoff Weeks)',
              fontsize=14, fontweight='bold', pad=20)
 ax.set_yticks([])
 ax.set_xticks(range(1, 19))
