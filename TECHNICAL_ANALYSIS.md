@@ -314,9 +314,15 @@ We weren't lucky; we were systematic.
 
 3. **Optimize for Sharpe, not raw expected value.** Risk-adjusted returns predict tournament success better than raw scoring.
 
-4. **Dual-QB strategy works.** Josh Allen + strategic backups gave us weekly optionality that #1 seed couldn't replicate. This proved critical: when Josh Allen suffered an injury in the championship game, we had Trevor Lawrence (waiver pickup) ready to step in and score 23.3 FPTS, allowing us to still win the championship 222.22 vs 212.0.
+4. **Dual-QB strategy works.** Josh Allen + strategic backups gave us weekly optionality that #1 seed couldn't replicate.
 
-5. **Bench depth is championship insurance.** Having a viable backup QB meant we weren't crushed by Josh Allen's injury at the most critical moment.
+**Verified QB Usage (2025 Season):**
+- **Josh Allen:** 15 games started, 3 benched, 364.62 total FPTS (24.3 avg/start)
+- **Trevor Lawrence:** 2 games started (waiver pickup), 46.42 total FPTS (23.2 avg/start)
+
+This dual-QB depth proved critical: when Josh Allen suffered an injury in the championship matchup (Weeks 17-18), we had Trevor Lawrence ready to step in. Despite losing our elite QB at the most critical moment, **we still won the championship 222.22 vs 212.0**.
+
+5. **Bench depth is championship insurance.** Having a viable backup QB meant we weren't crushed by Josh Allen's injury at the most critical moment. This flexibility is what separates champions from contenders.
 
 6. **Kicker efficiency is underrated.** Ka'imi Fairbairn's 190 FPTS came from 2-3 rounds later than elite skill positions, but his accuracy (99.1%) made him MVP-tier value.
 
