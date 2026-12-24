@@ -1,4 +1,4 @@
-# 2025 Brown Town Fantasy Football Championship: Data-Driven Analysis
+# 2025-26 Fantasy Football Championship: Quantitative Analysis
 
 **A technical deep-dive into how quantitative portfolio theory, Bayesian inference, and variance optimization led to winning the championship.**
 
