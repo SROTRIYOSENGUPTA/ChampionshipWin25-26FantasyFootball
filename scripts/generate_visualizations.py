@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate Quantitative Visualizations for 2025 Championship Analysis
+Generate Quantitative Visualizations for 2025-2026 Championship Analysis
 
 Creates 7 professional charts showing:
 1. Weekly Score Trend (Regular Season + Playoffs)
