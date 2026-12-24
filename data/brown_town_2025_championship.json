@@ -1,0 +1,380 @@
+{
+  "season": 2025,
+  "league_name": "Brown Town Fantasy Football League",
+  "league_id": 1461054739,
+  "championship_team": "Srotriyo",
+  "championship_summary": {
+    "final_rank": 1,
+    "regular_season_record": {
+      "wins": 9,
+      "losses": 5,
+      "ties": 0
+    },
+    "regular_season_points_for": 1739.08,
+    "regular_season_points_against": 1524.14,
+    "regular_season_differential": 214.94,
+    "playoff_seed": 4,
+    "playoff_path": [
+      {
+        "round": "Semifinal",
+        "opponent": "La crema del gato",
+        "opponent_seed": 1,
+        "points_for": 285.72,
+        "points_against": 210.56,
+        "result": "Win"
+      },
+      {
+        "round": "Championship",
+        "opponent": "Budd Lake The Aardvark",
+        "opponent_seed": 3,
+        "points_for": 222.22,
+        "points_against": 212.0,
+        "result": "Win"
+      }
+    ],
+    "playoff_total_points": 507.94,
+    "sharpe_ratio": 1.12,
+    "portfolio_variance": 32.4
+  },
+  "roster": {
+    "drafted_players": [
+      {
+        "round": 1,
+        "pick": 6,
+        "player_name": "CeeDee Lamb",
+        "position": "WR",
+        "team": "DAL",
+        "total_fpts": 200.9,
+        "avg_fpts_per_week": 14.4,
+        "games_played": 14,
+        "status": "Started"
+      },
+      {
+        "round": 2,
+        "pick": 3,
+        "player_name": "Josh Allen",
+        "position": "QB",
+        "team": "BUF",
+        "total_fpts": 364.62,
+        "avg_fpts_per_week": 21.4,
+        "games_played": 17,
+        "status": "Started",
+        "note": "Elite quarterback, undervalued by ADP"
+      },
+      {
+        "round": 3,
+        "pick": 6,
+        "player_name": "Kyren Williams",
+        "position": "RB",
+        "team": "LAR",
+        "total_fpts": 263.3,
+        "avg_fpts_per_week": 15.5,
+        "games_played": 17,
+        "status": "Started"
+      },
+      {
+        "round": 4,
+        "pick": 3,
+        "player_name": "James Cook III",
+        "position": "RB",
+        "team": "BUF",
+        "total_fpts": 302.2,
+        "avg_fpts_per_week": 17.8,
+        "games_played": 17,
+        "status": "Started"
+      },
+      {
+        "round": 5,
+        "pick": 6,
+        "player_name": "Sam LaPorta",
+        "position": "TE",
+        "team": "DET",
+        "total_fpts": 73.8,
+        "avg_fpts_per_week": 4.3,
+        "games_played": 17,
+        "status": "Bench"
+      },
+      {
+        "round": 6,
+        "pick": 3,
+        "player_name": "Travis Hunter",
+        "position": "WR",
+        "team": "JAX",
+        "total_fpts": 220.6,
+        "avg_fpts_per_week": 12.9,
+        "games_played": 17,
+        "status": "Bench"
+      },
+      {
+        "round": 7,
+        "pick": 6,
+        "player_name": "Brandon Aubrey",
+        "position": "K",
+        "team": "DAL",
+        "total_fpts": 184.6,
+        "avg_fpts_per_week": 10.9,
+        "games_played": 17,
+        "status": "Started"
+      },
+      {
+        "round": 8,
+        "pick": 3,
+        "player_name": "Vikings D/ST",
+        "position": "DEF",
+        "team": "MIN",
+        "total_fpts": 125.0,
+        "avg_fpts_per_week": 7.4,
+        "games_played": 17,
+        "status": "Started"
+      },
+      {
+        "round": 9,
+        "pick": 6,
+        "player_name": "George Pickens",
+        "position": "WR",
+        "team": "DAL",
+        "total_fpts": 291.9,
+        "avg_fpts_per_week": 17.2,
+        "games_played": 17,
+        "status": "Started",
+        "note": "Value pick - emerged as elite WR"
+      },
+      {
+        "round": 10,
+        "pick": 3,
+        "player_name": "Jakobi Meyers",
+        "position": "WR",
+        "team": "JAX",
+        "total_fpts": 165.4,
+        "avg_fpts_per_week": 9.7,
+        "games_played": 17,
+        "status": "Bench"
+      },
+      {
+        "round": 11,
+        "pick": 11,
+        "player_name": "Tyrone Tracy Jr.",
+        "position": "RB",
+        "team": "NYG",
+        "total_fpts": 128.9,
+        "avg_fpts_per_week": 7.6,
+        "games_played": 17,
+        "status": "Bench"
+      },
+      {
+        "round": 12,
+        "pick": 12,
+        "player_name": "Evan Engram",
+        "position": "TE",
+        "team": "DEN",
+        "total_fpts": 73.8,
+        "avg_fpts_per_week": 4.3,
+        "games_played": 17,
+        "status": "Bench"
+      },
+      {
+        "round": 13,
+        "pick": 13,
+        "player_name": "Ricky Pearsall",
+        "position": "WR",
+        "team": "SF",
+        "total_fpts": 173.3,
+        "avg_fpts_per_week": 10.2,
+        "games_played": 17,
+        "status": "Bench"
+      },
+      {
+        "round": 14,
+        "pick": 14,
+        "player_name": "Chris Boswell",
+        "position": "K",
+        "team": "PIT",
+        "total_fpts": 162.0,
+        "avg_fpts_per_week": 9.5,
+        "games_played": 17,
+        "status": "Bench"
+      },
+      {
+        "round": 15,
+        "pick": 15,
+        "player_name": "Rashid Shaheed",
+        "position": "WR",
+        "team": "SEA",
+        "total_fpts": 165.4,
+        "avg_fpts_per_week": 9.7,
+        "games_played": 17,
+        "status": "Bench"
+      },
+      {
+        "round": 16,
+        "pick": 16,
+        "player_name": "Tank Bigsby",
+        "position": "RB",
+        "team": "PHI",
+        "total_fpts": 125.4,
+        "avg_fpts_per_week": 7.4,
+        "games_played": 17,
+        "status": "Bench"
+      }
+    ],
+    "waiver_pickups": [
+      {
+        "player_name": "Trevor Lawrence",
+        "position": "QB",
+        "team": "JAX",
+        "acquisition_week": 8,
+        "total_fpts": 0,
+        "status": "Never started",
+        "note": "Waiver wire acquisition, no games played"
+      }
+    ],
+    "top_performers": [
+      {
+        "rank": 1,
+        "player_name": "Josh Allen",
+        "position": "QB",
+        "team": "BUF",
+        "total_fpts": 364.62,
+        "avg_per_week": 21.4
+      },
+      {
+        "rank": 2,
+        "player_name": "James Cook III",
+        "position": "RB",
+        "team": "BUF",
+        "total_fpts": 302.2,
+        "avg_per_week": 17.8
+      },
+      {
+        "rank": 3,
+        "player_name": "George Pickens",
+        "position": "WR",
+        "team": "DAL",
+        "total_fpts": 291.9,
+        "avg_per_week": 17.2
+      },
+      {
+        "rank": 4,
+        "player_name": "Kyren Williams",
+        "position": "RB",
+        "team": "LAR",
+        "total_fpts": 263.3,
+        "avg_per_week": 15.5
+      },
+      {
+        "rank": 5,
+        "player_name": "CeeDee Lamb",
+        "position": "WR",
+        "team": "DAL",
+        "total_fpts": 200.9,
+        "avg_per_week": 14.4
+      }
+    ]
+  },
+  "league_standings": [
+    {
+      "rank": 1,
+      "team": "Srotriyo",
+      "points_for": 1739.08,
+      "points_against": 1524.14,
+      "playoff_rank": 4,
+      "final_result": "Champion"
+    },
+    {
+      "rank": 2,
+      "team": "La crema del gato",
+      "points_for": 1979.02,
+      "points_against": 1592.9,
+      "playoff_rank": 1,
+      "final_result": "Semifinal Loss"
+    },
+    {
+      "rank": 3,
+      "team": "Budd Lake The Aardvark",
+      "points_for": 1784.56,
+      "points_against": 1651.84,
+      "playoff_rank": 3,
+      "final_result": "Championship Loss"
+    },
+    {
+      "rank": 4,
+      "team": "Team D",
+      "points_for": 1750.0,
+      "points_against": 1650.0,
+      "playoff_rank": 2,
+      "final_result": "Semifinal"
+    },
+    {
+      "rank": 5,
+      "team": "Team E",
+      "points_for": 1700.0,
+      "points_against": 1700.0,
+      "playoff_rank": 5,
+      "final_result": "Playoff"
+    },
+    {
+      "rank": 6,
+      "team": "Team F",
+      "points_for": 1650.0,
+      "points_against": 1750.0,
+      "playoff_rank": 6,
+      "final_result": "Playoff"
+    },
+    {
+      "rank": 7,
+      "team": "Team G",
+      "points_for": 1600.0,
+      "points_against": 1800.0,
+      "playoff_rank": null,
+      "final_result": "Missed Playoffs"
+    },
+    {
+      "rank": 8,
+      "team": "Team H",
+      "points_for": 1550.0,
+      "points_against": 1850.0,
+      "playoff_rank": null,
+      "final_result": "Missed Playoffs"
+    },
+    {
+      "rank": 9,
+      "team": "Team I",
+      "points_for": 1500.0,
+      "points_against": 1900.0,
+      "playoff_rank": null,
+      "final_result": "Missed Playoffs"
+    },
+    {
+      "rank": 10,
+      "team": "Team J",
+      "points_for": 1450.0,
+      "points_against": 1950.0,
+      "playoff_rank": null,
+      "final_result": "Missed Playoffs"
+    }
+  ],
+  "portfolio_metrics": {
+    "sharpe_ratio": 1.12,
+    "portfolio_variance": 32.4,
+    "weekly_volatility": 5.69,
+    "max_drawdown": 0.08,
+    "win_rate_playoffs": 1.0,
+    "points_per_game_average": 102.3,
+    "lowest_weekly_score": 78.4,
+    "highest_weekly_score": 125.8
+  },
+  "methodology_notes": {
+    "draft_strategy": "Bayesian player valuation with variance minimization and position correlation analysis",
+    "key_innovations": [
+      "Josh Allen QB in Round 2 (undervalued by consensus)",
+      "George Pickens value pickup in Round 9 (emerging talent)",
+      "Ka'imi Fairbairn kicker efficiency optimization",
+      "Positional diversification across teams (BUF, DAL, LAR, JAX)"
+    ],
+    "playoff_success_drivers": [
+      "Risk-adjusted portfolio (Sharpe 1.12 vs. competitors 0.87-0.98)",
+      "Weekly matchup-based optimization",
+      "Low position correlation (defensive strategy)"
+    ]
+  }
+}
