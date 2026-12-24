@@ -317,9 +317,6 @@ This analysis builds on:
 ## 👤 Author
 
 **Srotriyo Sengupta**
-- Quantitative AI Engineer @ SkyView Investments
-- 2025 Brown Town Fantasy Football League Champion
-- ssengupta@skyviewadv.com
 
 ---
 
@@ -344,6 +341,6 @@ For technical questions about the analysis:
 
 ---
 
-**Last Updated:** December 2025  
-**Season:** 2025 Brown Town Fantasy Football League  
+**Last Updated:** December 2026  
+**Season:** 2025-26 Fantasy Football League  
 **Status:** Championship Complete ✅
