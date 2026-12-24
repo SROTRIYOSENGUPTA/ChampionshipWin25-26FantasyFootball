@@ -323,7 +323,7 @@ ax2.set_title('Score Distribution (All Weeks)', fontsize=12, fontweight='bold')
 ax2.legend(fontsize=10)
 ax2.grid(True, alpha=0.3, axis='y')
 
-plt.suptitle('Scoring Variance & Consistency Analysis',
+plt.suptitle('2025-2026 Season: Scoring Variance & Consistency Analysis',
              fontsize=14, fontweight='bold', y=1.00)
 plt.tight_layout()
 plt.savefig(viz_dir / '7_variance_consistency.png', dpi=300, bbox_inches='tight')
