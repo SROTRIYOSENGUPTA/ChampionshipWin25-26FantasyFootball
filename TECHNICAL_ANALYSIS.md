@@ -6,7 +6,7 @@
 
 ## Abstract
 
-This article quantifies the data-driven strategies that led to winning the Brown Town Fantasy Football League championship in 2025. Using concepts from modern portfolio theory, Bayesian inference, and time-series forecasting, I'll demonstrate how systematic player evaluation, variance management, and dynamic position allocation outperformed consensus wisdom and higher-seeded competitors.
+This quantifies the data-driven strategies that led to winning the 2025-26 Fantasy Football League championship. Using concepts from modern portfolio theory, Bayesian inference, and time-series forecasting, I'll demonstrate how systematic player evaluation, variance management, and dynamic position allocation outperformed consensus wisdom and higher-seeded competitors.
 
 **Championship Result:** 1st Place, 2-0 Playoffs (285.72 vs 210.56 in semifinals; 222.22 vs 212.0 in championship)
 
@@ -371,8 +371,3 @@ The championship was won in the offseason, executed in the draft, managed throug
 **Next in the series:** Injury prediction models and their application to fantasy football lineup optimization.
 
 **Follow for:** Quantitative analysis of sports, fantasy football research, and the intersection of data science and uncertainty.
-
----
-
-*Srotriyo Sengupta | Quantitative AI Engineer | Fantasy Football Analyst*
-*2025 Brown Town League Champion*
